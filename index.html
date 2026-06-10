@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Naufal Darmawan | Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <style>
+      body {
+        scroll-behavior: smooth;
+      }
+
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        background: #f8f9fa;
+      }
+
+      .profile-img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #0d6efd;
+      }
+
+.skill-card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+.skill-card i{
+    font-size:60px;
+}
+      .section-title {
+        font-weight: bold;
+        margin-bottom: 30px;
+      }
+
+      .skill-badge {
+        font-size: 16px;
+        padding: 10px 15px;
+        margin: 5px;
+      }
+
+      .project-card {
+        transition: 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+      }
+
+      footer {
+        background: #212529;
+        color: white;
+        padding: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="">Portfolio</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Project</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Pengalaman</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5 text-center">
+            <img src="image/PASFOTO.JPG.jpeg" class="profile-img" alt="Profile" />
+          </div>
+
+          <div class="col-lg-7">
+            <h1 class="display-4 fw-bold">Naufal Darmawan</h1>
+
+            <h4 class="text-primary mb-3">Web Developer</h4>
+
+            <p class="lead">Fresh Graduate Teknik Informatika yang memiliki minat dalam pengembangan aplikasi berbasis web.</p>
+
+            <a href="https://drive.google.com/file/d/1jS2yxUhww8vaOW1WTzAnGe1e2peneUjB/view?usp=sharing" class="btn btn-primary btn-lg me-2" target="_blank"> Download CV </a>
+
+            <a href="#contact" class="btn btn-outline-primary btn-lg"> Hubungi Saya </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Tentang Saya</h2>
+
+        <p class="text-center">
+          Saya merupakan lulusan Teknik Informatika Universitas Indraprasta PGRI yang memiliki minat di bidang Web Development, Sistem Informasi, dan Teknologi Informasi. Memiliki pengalaman bekerja di Laboratorium Komputer kampus serta pengalaman magang di Lapas Subang dalam bidang administrasi dan pengelolaan arsip digital.
+Saya pernah mengembangkan sistem arsip digital untuk membantu proses pengelolaan dan pencarian dokumen agar lebih efektif dan terstruktur. Terbiasa bekerja secara teliti, bertanggung jawab, serta mampu beradaptasi dengan lingkungan kerja maupun tim. Saat ini saya terbuka untuk peluang karier dan pengembangan diri di bidang teknologi informasi.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <!-- <section id="skills" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center">Skills</h2>
+<section id="skills" class="py-5 bg-light"> -->
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Tech Stack</h2>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-html5-plain colored"></i>
+                    <h6 class="mt-3">HTML5</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-css3-plain colored"></i>
+                    <h6 class="mt-3">CSS3</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <h6 class="mt-3">JavaScript</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-bootstrap-plain colored"></i>
+                    <h6 class="mt-3">Bootstrap</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-php-plain colored"></i>
+                    <h6 class="mt-3">PHP</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-codeigniter-plain colored"></i>
+                    <h6 class="mt-3">CodeIgniter</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-mysql-plain colored"></i>
+                    <h6 class="mt-3">MySQL</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="skill-card text-center">
+                    <i class="devicon-git-plain colored"></i>
+                    <h6 class="mt-3">Git</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+        <!-- <div class="text-center">
+          <span class="badge bg-primary skill-badge">HTML</span>
+          <span class="badge bg-primary skill-badge">CSS</span>
+          <span class="badge bg-primary skill-badge">JavaScript</span>
+          <span class="badge bg-primary skill-badge">Bootstrap</span>
+          <span class="badge bg-primary skill-badge">PHP</span>
+          <span class="badge bg-primary skill-badge">CodeIgniter 3</span>
+          <span class="badge bg-primary skill-badge">MySQL</span>
+          <span class="badge bg-primary skill-badge">Git</span>
+        </div>
+      </div> -->
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h2 class="section-title text-center">Projects</h2>
+
+        <div class="row">
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card project-card h-100">
+              <img src="image/lapas.png" class="card-img-top" />
+
+              <div class="card-body">
+                <h5>Sistem Arsip Dokumen</h5>
+
+                <p>Aplikasi pengelolaan arsip dokumen berbasis web menggunakan CodeIgniter 3.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card project-card h-100">
+              <img src="image/jagung.png" class="card-img-top" />
+
+              <div class="card-body">
+                <h5>Sistem Pakar Jagung</h5>
+
+                <p>Sistem pakar diagnosis penyakit tanaman jagung menggunakan metode Naive Bayes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card project-card h-100">
+              <img src="image/inventory.png" class="card-img-top" />
+
+              <div class="card-body">
+                <h5>Inventory</h5>
+
+                <p>Inventory Desktop</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card project-card h-100">
+              <img src="image/jakarta.png" class="card-img-top" />
+
+              <div class="card-body">
+                <h5>Website Company Profile</h5>
+
+                <p>Website profil perusahaan yang responsif dan modern.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman -->
+    <section id="experience" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center">Pengalaman</h2>
+
+        <div class="card">
+          <div class="card-body">
+            <h4>Magang - Lembaga Pemasyarakatan Kelas IIA Subang</h4>
+
+            <ul>
+              <li>Menyiapkan dan memastikan ketersediaan sarana pendukung operasional seperti ruang rapat, kendaraan dinas, dan kebutuhan logistik.</li>
+              <li>Memantau penggunaan fasilitas umum agar berjalan efektif dan efisien sesuai kebutuhan operasional kantor.</li>
+              <li>Mengatur serta membantu pelaksanaan perawatan rutin fasilitas untuk menjaga kenyamanan dan kelancaran aktivitas kerja.</li>
+              <li>Mendukung kebutuhan operasional harian dan administrasi umum guna menunjang kelancaran kegiatan kantor.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h4>Laboratory Assistant Campus</h4>
+
+            <ul>
+              <li>Mempersiapkan laboratorium untuk kelas.</li>
+              <li>Membantu dosen dalam pelaksanaan praktikum.</li>
+              <li>Melakukan proses administrasi dan dokumentasi.</li>
+              <li>Membantu praktikan dalam memahami materi praktikum dan memecahkan masalah teknis.</li>
+             <li>Melakukan pemeliharaan dasar pada perangkat keras dan lunak di laboratorium.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact" class="py-5">
+      <div class="container text-center">
+        <h2 class="section-title">Kontak</h2>
+
+        <p></p>
+
+        <a href="https://wa.me/6281235698917" target="_blank" class="btn btn-success m-2">
+          <i class="bi bi-whatsapp"></i>
+          WhatsApp
+        </a>
+
+        <a href="https://www.linkedin.com/in/naufal-darmawan-759271248/" target="_blank" class="btn btn-primary m-2">
+          <i class="bi bi-linkedin"></i>
+          LinkedIn
+        </a>
+
+        <a href="https://instagram.com/naufaldarl" target="_blank" class="btn btn-danger m-2">
+          <i class="bi bi-instagram"></i>
+          Instagram
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container text-center">© 2026 Naufal Darmawan. All Rights Reserved.</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
